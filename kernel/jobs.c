@@ -1,6 +1,7 @@
 #include <ucs/jobs.h>
 #include <ucs/string.h>
 #include <ucs/timer.h>
+#include <ucs/klog.h>
 #include <ucs/kprintf.h>
 
 job_queue_t job_queue;
@@ -42,5 +43,5 @@ void job_startup(void *data) {
 
 void job_heartbeat(void *data) {
     (void)data;  // unused
-    kprintf("heartbeat: %lu ticks\n", (unsigned long)timer_ticks());
+    klog_printf("heartbeat: %lu ticks\n", (unsigned long)timer_ticks());
 }
