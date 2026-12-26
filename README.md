@@ -18,7 +18,7 @@ repository; point `KADAVAR_DIR` at any checkout of it.
 
 ### Jobs
 
-- `job_startup(data)` — prints `"systemd: jobs started"` once immediately.
+- `job_startup(data)` — prints `"kadaver: jobs started"` once immediately.
 - `job_heartbeat(data)` — writes `"heartbeat: <ticks>"` to the kernel log
   buffer via `klog_printf` (so it shows up in `dmesg`).
 

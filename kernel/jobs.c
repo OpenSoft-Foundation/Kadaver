@@ -36,7 +36,7 @@ void job_queue_tick(job_queue_t *jq, uint32_t ticks) {
 void job_startup(void *data) {
     static bool started = false;
     if (!started) {
-        kprintf("systemd: jobs started\n");
+        kprintf("kadaver: jobs started\n");
         started = true;
     }
 }
